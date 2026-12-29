@@ -109,7 +109,7 @@ def decode(archive):
 
 def main():
     if len(sys.argv) != 4 or sys.argv[1] not in ("compress", "decompress"):
-        sys.exit("Try: python huff.py compress (or decompress) input output")
+        sys.exit("Try: python3 huff.py compress (or decompress) input output")
 
     command, source, target = sys.argv[1:]
 
