@@ -68,14 +68,15 @@ import os
 import sys
 
 class Node:
-    def __init__(self, freq, char=None, left=None, right=None):
+    def __init__(self, freq,min_byte, char=None, left=None, right=None):
         self.freq = freq
+        self.min_byte = min_byte 
         self.char = char
         self.left = left
         self.right = right
 
     def __lt__(self, other):
-        return self.freq < other.freq
+        return (self.freq, self.min_byte) < (other.freq, other.min_byte)
 
 def build_huffman_tree(text):
     if not text:
