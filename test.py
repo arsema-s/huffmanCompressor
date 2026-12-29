@@ -64,6 +64,8 @@
 # print(encode(str))
 
 import heapq
+import os
+import sys
 
 class Node:
     def __init__(self, freq, char=None, left=None, right=None):
